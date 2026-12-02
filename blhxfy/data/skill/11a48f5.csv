@@ -1,0 +1,10 @@
+﻿id,name,detail
+npc,斑特,3040688000
+special,,光属性伤害(特大)/恐怖效果/光属性角色技能性能UP
+skill-1,,<div class=prt-text-small>自身获得誇血之祝福效果/屏障效果<br><span class=text-blue>◆2次发动对象变为光属性角色/誇血之祝福效果中，攻防UP/连击率UP/吸收效果</span></div>
+skill-2,,<div class=prt-text-small>对敌方造成光属性伤害/连击率DOWN(累积)<br><span class=text-blue>◆根据发动次数攻击次数UP(最大5次)</span></div>
+skill-3,,<div class=prt-text-small>光属性角色暴击率UP/会心效果/免疫驱散效果(1次)<span class=text-blue>◆若角色处于誇血之祝福效果中，追加再攻击效果</span></div>
+support-1,,<div class=prt-text-small>自身吸收敌方HP时，对敌方造成光属性伤害/光属性角色获得随机2个强化效果</div>
+support-2,,<div class=prt-text-small>光属性角色每累积吸收4次敌方HP，技能2发动/技能3的cd缩短1回合/誇血之祝福效果中的同伴回复1个弱体效果/光属性追击效果</div>
+skill-lb,LB技能,
+intro,,
