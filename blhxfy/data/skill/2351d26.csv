@@ -1,0 +1,10 @@
+﻿id,name,detail
+npc,拉,3040687000
+special,,<div class=prt-text-small>风属性伤害(特大)/7次风属性追加伤害<br><span class=text-blue>◆阿顿效果中，技能2的cd缩短2回合</span></div>
+skill-1,,<div class=prt-text-small>对敌方造成6次风属性伤害/驱散1个强化效果/风属性角色连击率UP(累积)/造成伤害上升(累积)<span class=text-blue>◆阿顿效果中，攻击次数翻倍</span></div>
+skill-2,,<div class=prt-text-small>付与敌方全体2个随机强化效果/风属性角色风属性攻击UP/伤害上限UP/弱点属性追击效果</div>
+skill-3,,<div class=prt-text-small>自身获得阿顿效果/其他技能可即刻使用<span class=text-blue>◆效果中，此技能变化为「バリーク・ムンハミル」/风属性角色技能性能UP/受伤减轻/免疫驱散</span></div>
+support-1,,<div class=prt-text-small>若回合结束时自身拥有10个以上强化效果，技能3的预备回合与cd缩短1回合<span class=text-blue>◆若拥有15个以上强化效果，追加技能1可即刻使用</span></div>
+support-2,,<div class=prt-text-small>风属性角色每使用3次技能，拉对敌方造成7倍风属性伤害/回复风属性角色HP/回复1个弱体效果</div>
+skill-lb,LB技能,
+intro,,
