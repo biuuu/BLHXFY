@@ -1,0 +1,10 @@
+﻿id,name,detail
+npc,库碧拉,3040690000
+special,,水属性伤害(特大)/连击率DOWN/特殊技伤害DOWN
+skill-1,,<div class=prt-text-small>对敌方造成2次水属性伤害/防御DOWN/弱体耐性DOWN/驱散1个强化效果</div>
+skill-2,,<div class=prt-text-small>水属性角色三连击率UP/技能性能UP/格挡效果/自身以外水属性角色获得祝包效果<span class=text-blue>◆付与祝包效果时，回复HP/追加回复全部弱体效果/祝包效果中，回合结束时存在可回复的弱体效果时，消耗此效果回复HP/回复全部弱体效果</span></div>
+skill-3,,<div class=prt-text-small>自身获得反击效果(受击/3次)/吸收效果/援护效果(全体)/火属性伤害80%减轻</div>
+support-1,,<div class=prt-text-small>我方全体对目标敌人造成12次技能伤害的回合结束时，技能1可即刻使用/水属性角色每使用12次伤害技能，技能1变化为「凍ノ連槍」并可即刻使用</div>
+support-2,,<div class=prt-text-small>奥义值积累缓慢但技能造成伤害UP/最大HPUP/自身HP越少防御UP/受击时技能2的cd缩短1回合</div>
+skill-lb,LB技能,
+intro,,

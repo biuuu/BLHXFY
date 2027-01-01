@@ -1,0 +1,11 @@
+﻿id,name,detail
+npc,野槌,3040695000
+special,,<div class=prt-text-small>土属性伤害(特大)/物品掉落率UP(1次)/技能1可即刻使用</div>
+skill-1,,<div class=prt-text-small>对敌方造成3次土属性伤害/连击率DOWN(累积)/剧毒Lv上升1(最大10)</div>
+skill-2,,<div class=prt-text-small>土属性角色获得稀蛇的祈祷效果<br><span class=text-blue>◆效果中，再生效果/格挡效果/免疫驱散/回合结束时弱体效果缩短1回合</span></div>
+skill-3,,<div class=prt-text-small>土属性角色可即刻发动奥义</div>
+support-1,,<div class=prt-text-small>自身处于稀蛇的祈祷效果中，技能1可在1回合内连续使用2次/自身奥义可发动2次/土属性角色在回合结束时奥义值20%UP</div>
+support-2,,<div class=prt-text-small>自身受到土属性角色回复或强化效果时，自身强化技能cd缩短1回合/队伍中的土属性角色奥义值40%UP</div>
+support-3,,<div class=prt-text-small>战斗结束时有概率遭遇野槌蛇<span class=text-blue>◆自身处于后排时同样发动</span></div>
+skill-lb,LB技能,
+intro,,

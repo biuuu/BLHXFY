@@ -1,0 +1,10 @@
+﻿id,name,detail
+npc,马普拉,3040691000
+special,,风属性伤害(特大)/自身技能cd缩短2回合
+skill-1,,对敌方造成8次风属性伤害/风属性防御DOWN(累积)/驱散1个强化效果
+skill-2,,<div class=prt-text-small>自身获得智慧光效果<br><span class=text-blue>◆仅在无智慧光效果时可使用/效果中，获得弱点属性追击效果/普攻后发动技能1</span></div>
+skill-3,,风属性角色获得影击效果/伤害上限UP
+support-1,,<div class=prt-text-small>普攻不积累奥义值但必定三连击/每次普攻对随机目标造成2Hit</div>
+support-2,,根据装备的「枪」「斧」数量依次获得以下效果(攻击UP/普攻造成伤害上升/三连击发动时获得风属性追击效果/普攻Hit数增加1/战斗开始时，自身获得智慧光效果)
+skill-lb,LB技能,
+intro,,
